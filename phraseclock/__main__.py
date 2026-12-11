@@ -20,8 +20,8 @@ def main():
     parser.add_argument("--report", type=Path, required=True)
     parser.add_argument("--workers", type=int, default=4)
     parser.add_argument(
-        "--renderer", choices=("original", "pulse-clock"), default="original",
-        help="Select the original R3 release or the separately evaluated pitch-synchronous renderer.",
+        "--renderer", choices=("original", "pulse-clock"), default="pulse-clock",
+        help="Default to final submission 3595. Use original for R3 submission 3593.",
     )
     parser.add_argument(
         "--grid", type=Path, help="Verified aggregate grid produced by tools/fit_clock.py."

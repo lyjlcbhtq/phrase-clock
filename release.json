@@ -1,10 +1,27 @@
 {
   "name": "Phrase Clock",
   "preset": "group_full",
-  "renderer": "Rubber Band 4.0.0 R3 offline",
+  "renderer": "Praat 6.1.38 overlap-add via Parselmouth 0.4.7",
   "aggregate_grid_fit_pairs": 184,
   "preset_selection_pairs": 101,
   "reserved_fresh_pairs": 188,
   "grid_canonical_sha256": "d76a3e2f6a69a2b6f354f08041fa22540eef717c82b51ea5f36b86d0a219645f",
-  "dataset_provenance": "Organizer development release and organizer test release only"
+  "dataset_provenance": "Organizer development release and organizer test release only",
+  "selected_submission": 3595,
+  "submissions": {
+    "3593": {
+      "command_option": "original",
+      "planner": "group_full",
+      "renderer": "Rubber Band 4.0.0 R3 offline",
+      "speaker_similarity": 0.9051,
+      "capped_utmos_ratio": 0.4615
+    },
+    "3595": {
+      "command_option": "pulse-clock",
+      "planner": "group_full",
+      "renderer": "Praat 6.1.38 overlap-add via Parselmouth 0.4.7",
+      "speaker_similarity": 0.9074,
+      "capped_utmos_ratio": 0.6965
+    }
+  }
 }
