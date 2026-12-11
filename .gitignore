@@ -1,0 +1,12 @@
+.work/
+private/
+__pycache__/
+*.pyc
+*.nb[ci]
+*.zip
+*.wav
+*.flac
+*.tar.gz
+
+!examples/original.wav
+!examples/slow.wav
